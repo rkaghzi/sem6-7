@@ -1,0 +1,4 @@
+date,day,month,year,category,is_valid
+23/07/1647,23,7,1647,Valid: Regular date,True
+21/05/0946,21,5,946,Invalid: Other reason,True
+04/02/1495,4,2,1495,Valid: February (non-leap day),True

@@ -1,0 +1,26 @@
+[
+  {
+    "date": "23/07/1647",
+    "day": 23,
+    "month": 7,
+    "year": 1647,
+    "category": "Valid: Regular date",
+    "is_valid": true
+  },
+  {
+    "date": "21/05/0946",
+    "day": 21,
+    "month": 5,
+    "year": 946,
+    "category": "Invalid: Other reason",
+    "is_valid": true
+  },
+  {
+    "date": "04/02/1495",
+    "day": 4,
+    "month": 2,
+    "year": 1495,
+    "category": "Valid: February (non-leap day)",
+    "is_valid": true
+  }
+]

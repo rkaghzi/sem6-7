@@ -1,0 +1,14 @@
+// goes in the main file later
+from diagnostic_agent import Rule, DiagnosticAgent
+
+# Sample rules (more will be added from data)
+rules = [
+    Rule({"Fatigue": 7, "Joint Pain": 6}, "Possible Lupus"),
+    Rule({"Nausea": 5, "Medication": 1}, "Check for side effects"),
+]
+
+# Simulated user input
+input_data = {"Fatigue": 8, "Joint Pain": 7, "Nausea": 2}
+
+agent = DiagnosticAgent(rules)
+print(agent.diagnose(input_data))  # Output: ['Possible Lupus']
